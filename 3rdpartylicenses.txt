@@ -26,6 +26,14 @@ A Commercial license for [DevExpress controls](https://www.devexpress.com/Suppor
 ## Support
 
 For any questions regarding the use of DevExpress Web Diagram, please refer to our [Support Center](https://www.devexpress.com/Support/Center).
+
+## Software Bill of Materials (SBOM)
+
+[Download the SBOM file for this package](https://sbom.devexpress.com/npm/devexpress-diagram/2.2.33)
+
+Refer to the following help topic for additional information: [Software Bill of Materials (SBOM) for DevExpress .NET assemblies/NuGet packages, JavaScript, VCL and other redistributable artifacts](https://www.devexpress.com/go/DevExpress_Security_SBOM.aspx).
+
+See Also: [Information Security](https://www.devexpress.com/support/information-security.xml) | [Security - What You Need to Know](https://docs.devexpress.com/GeneralInformation/403365/security/security)
 --------------------------------------------------------------------------------
 Package: jszip
 License: "(MIT OR GPL-3.0-or-later)"
@@ -711,6 +719,14 @@ A Commercial license for [DevExpress controls](https://www.devexpress.com/Suppor
 
 For any questions regarding the use of DevExpress Web Gantt, please refer to our [Support Center](https://www.devexpress.com/Support/Center).
 
+## Software Bill of Materials (SBOM)
+
+[Download the SBOM file for this package](https://sbom.devexpress.com/npm/devexpress-gantt/4.1.73)
+
+Refer to the following help topic for additional information: [Software Bill of Materials (SBOM) for DevExpress .NET assemblies/NuGet packages, JavaScript, VCL and other redistributable artifacts](https://www.devexpress.com/go/DevExpress_Security_SBOM.aspx).
+
+See Also: [Information Security](https://www.devexpress.com/support/information-security.xml) | [Security - What You Need to Know](https://docs.devexpress.com/GeneralInformation/403365/security/security)
+
 --------------------------------------------------------------------------------
 Package: devextreme-quill
 License: "BSD-3-Clause"
@@ -755,6 +771,15 @@ License: "SEE LICENSE IN README.md"
 # DevExtreme ThemeBuilder
 
 This package powers the [DevExtreme ThemeBuilder](https://js.devexpress.com/Documentation/Guide/Themes_and_Styles/ThemeBuilder/). Use the ThemeBuilder on the ([web](https://devexpress.github.io/ThemeBuilder/) or in the [command line](https://js.devexpress.com/Documentation/Guide/Common/DevExtreme_CLI/#ThemeBuilder)) to create custom DevExtreme themes.
+
+## Software Bill of Materials (SBOM)
+
+[Download the SBOM file for this package](https://sbom.devexpress.com/npm/devextreme-themebuilder/26.2.3)
+
+Refer to the following help topic for additional information: [Software Bill of Materials (SBOM) for DevExpress .NET assemblies/NuGet packages, JavaScript, VCL and other redistributable artifacts](https://www.devexpress.com/go/DevExpress_Security_SBOM.aspx).
+
+See Also: [Information Security](https://www.devexpress.com/support/information-security.xml) | [Security - What You Need to Know](https://docs.devexpress.com/GeneralInformation/403365/security/security)
+
 --------------------------------------------------------------------------------
 Package: file-saver
 License: "MIT"
@@ -1812,49 +1837,43 @@ License: "SEE LICENSE IN README.md"
 
 # DevExtreme
 
-DevExtreme is an enterprise-ready suite of powerful, engaging UI components for popular front-end frameworks: Angular, React, Vue, and jQuery.
+DevExtreme is our award-winning, enterprise-ready UI component suite for today’s most popular front-end frameworks: Angular, React, Vue, and jQuery.
 
 ![DevExtreme components](https://js.devexpress.com/Content/Images/Main/modern/AdaptivityDesktop.png)
 
-DevExtreme components are responsive and accessible. They work well across different devices, screen sizes, and input methods. Whether your target audience uses phones, PCs or screen readers - DevExpress components are up to the task.
+Our modern JavaScript/TypeScript component suite includes data grids, pivot tables, interactive charts, data editors, navigation, and multi-purpose UI components. DevExtreme component libraries are responsive and support accessibility standards. They address a broad range of use case scenarios and are optimized to work as expected across different devices, screen sizes, and input methods.
 
-Our range of powerful, modern JavaScript components includes data grids, interactive charts, data editors and widgets. View the [Demo Gallery](https://js.devexpress.com/Demos/WidgetsGallery/) to see our components in action.
+## Resources
 
-- Official website: [js.devexpress.com](https://js.devexpress.com)
-- Pricing: [js.devexpress.com/buy](https://js.devexpress.com/Buy)
-- Licensing: [js.devexpress.com/licensing](https://js.devexpress.com/Licensing)
-- Support: [www.devexpress.com/support](https://www.devexpress.com/support)
+- [Components](https://js.devexpress.com/Documentation/Guide/) - a complete list of available DevExtreme UI components
+- [Demos](https://js.devexpress.com/Demos/WidgetsGallery/) - interactive examples with source code
+- [Documentation](https://js.devexpress.com/Documentation/Guide/) - guides and APIs
+- [Responsive UI Templates](https://js.devexpress.com/Templates/UITemplates/) - a set of pre-built app modules for use in your next great DevExtreme-powered project
 
-## Getting Started
+## License
 
-The DevExtreme website includes "Getting Started" guides for every aspect of DevExtreme:
+DevExtreme requires a paid license for commercial use. For additional information on pricing and licensing terms, please visit the following:
 
-- Angular
-    - [Create a DevExtreme Angular Application](https://js.devexpress.com/Angular/Documentation/Guide/Angular_Components/Getting_Started/Create_a_DevExtreme_Application/)
-    - [Add DevExtreme to an Angular Application](https://js.devexpress.com/Angular/Documentation/Guide/Angular_Components/Getting_Started/Add_DevExtreme_to_an_Angular_CLI_Application/)
+- [Pricing](https://js.devexpress.com/Buy)
+- [Licensing](https://js.devexpress.com/Documentation/Guide/Common/Licensing/)
 
-- React
-    - [Create a DevExtreme React Application](https://js.devexpress.com/React/Documentation/Guide/React_Components/Create_a_DevExtreme_Application/)
-    - [Add DevExtreme to a React Application](https://js.devexpress.com/React/Documentation/Guide/React_Components/Add_DevExtreme_to_a_React_Application/)
+Explore DevExtreme at your own pace with our Free [30-Day Trial version](https://js.devexpress.com/Documentation/Guide/Common/Licensing/#Evaluation_Trial).
 
-- Vue
-    - [Create a DevExtreme Vue Application](https://js.devexpress.com/Vue/Documentation/Guide/Vue_Components/Create_a_DevExtreme_Application/)
-    - [Add DevExtreme to a Vue Application](https://js.devexpress.com/Vue/Documentation/Guide/Vue_Components/Add_DevExtreme_to_a_Vue_Application/)
+## Release Notes
 
-- jQuery
-    - [Add DevExtreme to a jQuery Application](https://js.devexpress.com/jQuery/Documentation/Guide/jQuery_Components/Add_DevExtreme_to_a_jQuery_Application/)
+For our latest release notes, refer to the [What's New](https://www.devexpress.com/subscriptions/whats-new/#devextreme) section of DevExpress.com
 
-## Learn
+## Get Started
 
-- [Demo Gallery](https://js.devexpress.com/Demos/WidgetsGallery)
-- [Responsive UI Templates](https://js.devexpress.com/Templates/UITemplates)
-- [Documentation](https://js.devexpress.com/Documentation)
-- [Examples on GitHub](https://github.com/DevExpress-Examples)
-- [YouTube videos](https://www.youtube.com/playlist?list=PL8h4jt35t1wjGvgflbHEH_e3b23AA30-z)
+Follow the guides below to add DevExtreme components to your app:
 
-## Contributing
+[Angular](https://js.devexpress.com/Angular/Documentation/Guide/Angular_Components/Getting_Started/Add_DevExtreme_to_an_Angular_CLI_Application/) | [React](https://js.devexpress.com/React/Documentation/Guide/React_Components/Add_DevExtreme_to_a_React_Application/) | [Vue](https://js.devexpress.com/Vue/Documentation/Guide/Vue_Components/Add_DevExtreme_to_a_Vue_Application/) | [jQuery](https://js.devexpress.com/jQuery/Documentation/Guide/jQuery_Components/Add_DevExtreme_to_a_jQuery_Application/)
 
-The DevExtreme team welcomes outside contributions of bug reports and feature requests. Read our [contribution guidelines](CONTRIBUTING.md) for more information.
+Using AI agents to build a DevExtreme app? Check out our [AI-assisted development tools](https://js.devexpress.com/Documentation/Guide/AI-assisted_Development/Overview/) (MCP Server and AI Agent Skills).
+
+## Support and Feedback
+
+To report a bug, request a feature, or ask a question, submit a ticket via the [DevExpress Support Center](https://www.devexpress.com/Support/Center) (available to customers with an active DevExtreme license).
 
 --------------------------------------------------------------------------------
 Package: inferno
@@ -1907,57 +1926,42 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 --------------------------------------------------------------------------------
-Package: @babel/runtime
-License: "MIT"
-
-MIT License
-
-Copyright (c) 2014-present Sebastian McKenzie and other contributors
-
-Permission is hereby granted, free of charge, to any person obtaining
-a copy of this software and associated documentation files (the
-"Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
-
-The above copyright notice and this permission notice shall be
-included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
-LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
-WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
---------------------------------------------------------------------------------
 Package: devextreme-angular
-License: "MIT"
+License: "SEE LICENSE IN README.md"
 
-The MIT License (MIT)
+# DevExtreme for Angluar
 
-Copyright (c) Developer Express Inc.
+[![NPM version](https://img.shields.io/npm/v/devextreme-angular.svg?maxAge=43200)](https://www.npmjs.com/package/devextreme-angular)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+The `devextreme-angular` package contains the [DevExtreme component suite](http://js.devexpress.com/Demos/WidgetsGallery/) for the [Angular](https://angular.io/) framework.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+* [Documentation](https://js.devexpress.com/Angular/Documentation/Guide/Angular_Components/DevExtreme_Angular_Components/)
+* [Demo Gallery](https://js.devexpress.com/Demos/WidgetsGallery/Demo/DataGrid/Overview/Angular/Light/)
+* [Responsive UI Templates](https://js.devexpress.com/Angular/Templates/UITemplates/)
+* [Application Template](https://js.devexpress.com/Angular/Documentation/Guide/Angular_Components/Application_Template/)
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+## License
+
+DevExtreme requires a paid license for commercial use. For additional information on pricing and licensing terms, please visit the following links:
+
+* [Pricing](https://js.devexpress.com/buy)
+* [Licensing](https://js.devexpress.com/angular/documentation/guide/common/licensing/)
+
+Explore DevExtreme at your own pace with our Free [30-Day Trial version](https://js.devexpress.com/Download/).
+
+## Support & Feedback
+
+For more information on the Angular framework and how to use it, see this [official documentation](https://angular.io/docs).
+
+If you own an [active DevExtreme license](https://js.devexpress.com/Licensing/#Commercial), submit your questions, suggestions, and bug reports to the [DevExpress Support Center](https://www.devexpress.com/sc).
+
+## Software Bill of Materials (SBOM)
+
+[Download the SBOM file for this package](https://sbom.devexpress.com/npm/devextreme-angular/26.2.3)
+
+Refer to the following help topic for additional information: [Software Bill of Materials (SBOM) for DevExpress .NET assemblies/NuGet packages, JavaScript, VCL and other redistributable artifacts](https://www.devexpress.com/go/DevExpress_Security_SBOM.aspx).
+
+See Also: [Information Security](https://www.devexpress.com/support/information-security.xml) | [Security - What You Need to Know](https://docs.devexpress.com/GeneralInformation/403365/security/security)
 
 --------------------------------------------------------------------------------
 Package: @preact/signals-core
@@ -2081,6 +2085,22 @@ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+--------------------------------------------------------------------------------
+Package: tslib
+License: "0BSD"
+
+Copyright (c) Microsoft Corporation.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY
+AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
+OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+PERFORMANCE OF THIS SOFTWARE.
 --------------------------------------------------------------------------------
 Package: core-js
 License: "MIT"
